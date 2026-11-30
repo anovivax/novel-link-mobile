@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-11-30 13:33:59",
+  "generated_at": "2026-11-30 13:34:12",
   "records": [
+    {
+      "id": "0aafebcf-04a8-468a-9e70-d1c5ee953c12",
+      "code": "505",
+      "title": "บอสลับวงการบันเทิง",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30 13:34:12",
+      "updated_at": "2026-11-30 13:34:12",
+      "old_link": "https://www.youtube.com/playlist?list=PLerhx9c3KLTs",
+      "new_link": "https://www.youtube.com/playlist?list=PLFp9GzgEQY94",
+      "copy_text": "[เสียงเก่า] บอสลับวงการบันเทิง\nhttps://www.youtube.com/playlist?list=PLerhx9c3KLTs\n[เสียงใหม่] บอสลับวงการบันเทิง\nhttps://www.youtube.com/playlist?list=PLFp9GzgEQY94"
+    },
     {
       "id": "89ee965f-364d-44a8-9bd2-01bb9d4b6b90",
       "code": "504",
