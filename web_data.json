@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-11-30 13:36:54",
+  "generated_at": "2026-11-30 13:37:14",
   "records": [
+    {
+      "id": "6fc53bca-4d8e-4474-aad8-2bfd9df5a272",
+      "code": "180",
+      "title": "เมื่อฉันมีจักรวรรดิสุดโกงตั้งแต่เริ่มเกม",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30 13:37:14",
+      "updated_at": "2026-11-30 13:37:14",
+      "old_link": "https://www.youtube.com/playlist?list=PLQXPIG4OrX8o",
+      "new_link": "https://www.youtube.com/playlist?list=PLQmey9sQGUBc",
+      "copy_text": "[เสียงเก่า] เมื่อฉันมีจักรวรรดิสุดโกงตั้งแต่เริ่มเกม\nhttps://www.youtube.com/playlist?list=PLQXPIG4OrX8o\n[เสียงใหม่] เมื่อฉันมีจักรวรรดิสุดโกงตั้งแต่เริ่มเกม\nhttps://www.youtube.com/playlist?list=PLQmey9sQGUBc"
+    },
     {
       "id": "21d44911-9347-46de-9db6-70aed8a0b5ca",
       "code": "179",
