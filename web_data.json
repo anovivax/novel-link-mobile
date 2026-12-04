@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-04 19:52:41",
+  "generated_at": "2026-12-04 19:53:08",
   "records": [
+    {
+      "id": "80a9e4ae-cbec-49cc-a074-45554f9f434d",
+      "code": "182",
+      "title": "แค่ชำแหละศพมอนสเตอร์ฉันก็เก่งเกินใคร",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-04",
+      "created_at": "2026-12-04 19:53:08",
+      "updated_at": "2026-12-04 19:53:08",
+      "old_link": "https://www.youtube.com/playlist?list=PLMENLEtmxk4Q",
+      "new_link": "https://www.youtube.com/playlist?list=PLH_Cee8urdyU",
+      "copy_text": "[เสียงเก่า] แค่ชำแหละศพมอนสเตอร์ฉันก็เก่งเกินใคร\nhttps://www.youtube.com/playlist?list=PLMENLEtmxk4Q\n[เสียงใหม่] แค่ชำแหละศพมอนสเตอร์ฉันก็เก่งเกินใคร\nhttps://www.youtube.com/playlist?list=PLH_Cee8urdyU"
+    },
     {
       "id": "9ba76f60-c97c-4730-892e-f44e127603aa",
       "code": "302",
