@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-04 19:51:46",
+  "generated_at": "2026-12-04 19:51:55",
   "records": [
+    {
+      "id": "76473ba1-9273-4c15-9f65-11e985a0ebb8",
+      "code": "299",
+      "title": "เปิดสวนสัตว์ไลฟ์สดด้วยสัตว์วิเศษ",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-04",
+      "created_at": "2026-12-04 19:51:55",
+      "updated_at": "2026-12-04 19:51:55",
+      "old_link": "https://www.youtube.com/playlist?list=PLEgXlV0xiHEY",
+      "new_link": "https://www.youtube.com/playlist?list=PLLPUk_wWhlkM",
+      "copy_text": "[เสียงเก่า] เปิดสวนสัตว์ไลฟ์สดด้วยสัตว์วิเศษ\nhttps://www.youtube.com/playlist?list=PLEgXlV0xiHEY\n[เสียงใหม่] เปิดสวนสัตว์ไลฟ์สดด้วยสัตว์วิเศษ\nhttps://www.youtube.com/playlist?list=PLLPUk_wWhlkM"
+    },
     {
       "id": "e2bad433-fdbb-45d4-a7ac-571f978443f5",
       "code": "298",
