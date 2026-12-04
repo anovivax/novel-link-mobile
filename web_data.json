@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-04 19:52:31",
+  "generated_at": "2026-12-04 19:52:41",
   "records": [
+    {
+      "id": "9ba76f60-c97c-4730-892e-f44e127603aa",
+      "code": "302",
+      "title": "มหาจักรพรรดิสยบหมื่นภพ",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-04",
+      "created_at": "2026-12-04 19:52:41",
+      "updated_at": "2026-12-04 19:52:41",
+      "old_link": "https://www.youtube.com/playlist?list=PLXu9qLxv2ai0",
+      "new_link": "https://www.youtube.com/playlist?list=PLXEzIqjumHys",
+      "copy_text": "[เสียงเก่า] มหาจักรพรรดิสยบหมื่นภพ\nhttps://www.youtube.com/playlist?list=PLXu9qLxv2ai0\n[เสียงใหม่] มหาจักรพรรดิสยบหมื่นภพ\nhttps://www.youtube.com/playlist?list=PLXEzIqjumHys"
+    },
     {
       "id": "e8b5037e-c079-411d-9b2c-679c2b1687e3",
       "code": "301",
