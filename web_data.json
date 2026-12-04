@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-04 19:53:38",
+  "generated_at": "2026-12-04 19:53:59",
   "records": [
+    {
+      "id": "6f4ad3ce-f0f6-49c4-9a7b-02c88f7e80c5",
+      "code": "186",
+      "title": "วันสิ้นโลกเสบียงไม่มีวันหมด",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-04",
+      "created_at": "2026-12-04 19:53:59",
+      "updated_at": "2026-12-04 19:53:59",
+      "old_link": "https://www.youtube.com/playlist?list=PLC8CBeyvB4nw",
+      "new_link": "https://www.youtube.com/playlist?list=PLehrkySuaqCc",
+      "copy_text": "[เสียงเก่า] วันสิ้นโลกเสบียงไม่มีวันหมด\nhttps://www.youtube.com/playlist?list=PLC8CBeyvB4nw\n[เสียงใหม่] วันสิ้นโลกเสบียงไม่มีวันหมด\nhttps://www.youtube.com/playlist?list=PLehrkySuaqCc"
+    },
     {
       "id": "fb9df4b2-2a05-4bc8-82ce-b491467af287",
       "code": "185",
