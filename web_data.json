@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-05 21:08:57",
+  "generated_at": "2026-12-05 21:09:17",
   "records": [
+    {
+      "id": "5a849a8c-9f78-4bce-adb2-a61ae13090ac",
+      "code": "515",
+      "title": "ดัดแปลงชะตากาลเวลา",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2026-12-05",
+      "created_at": "2026-12-05 21:09:17",
+      "updated_at": "2026-12-05 21:09:17",
+      "old_link": "https://www.youtube.com/playlist?list=PLGizOmF1hz0Q",
+      "new_link": "https://www.youtube.com/playlist?list=PLE9pAoGfWMkI",
+      "copy_text": "[เสียงเก่า] ดัดแปลงชะตากาลเวลา\nhttps://www.youtube.com/playlist?list=PLGizOmF1hz0Q\n[เสียงใหม่] ดัดแปลงชะตากาลเวลา\nhttps://www.youtube.com/playlist?list=PLE9pAoGfWMkI"
+    },
     {
       "id": "04cf4f29-593a-46c3-ad52-dc0e47427e3e",
       "code": "514",
