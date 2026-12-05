@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-05 21:09:17",
+  "generated_at": "2026-12-05 21:09:29",
   "records": [
+    {
+      "id": "0ff4f077-c922-42cf-9ba4-a85f8d8fdba4",
+      "code": "516",
+      "title": "ระบบซื้อเวลาไร้พ่าย",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2026-12-05",
+      "created_at": "2026-12-05 21:09:29",
+      "updated_at": "2026-12-05 21:09:29",
+      "old_link": "https://www.youtube.com/playlist?list=PLFwkNWCYDFwQ",
+      "new_link": "https://www.youtube.com/playlist?list=PLeu6b_GjmcpM",
+      "copy_text": "[เสียงเก่า] ระบบซื้อเวลาไร้พ่าย\nhttps://www.youtube.com/playlist?list=PLFwkNWCYDFwQ\n[เสียงใหม่] ระบบซื้อเวลาไร้พ่าย\nhttps://www.youtube.com/playlist?list=PLeu6b_GjmcpM"
+    },
     {
       "id": "5a849a8c-9f78-4bce-adb2-a61ae13090ac",
       "code": "515",
