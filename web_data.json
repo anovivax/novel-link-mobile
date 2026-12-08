@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-08 13:02:12",
+  "generated_at": "2026-12-08 13:02:19",
   "records": [
+    {
+      "id": "0813eb71-41f4-41ed-8e27-776e43907415",
+      "code": "190",
+      "title": "จำลองชะตา สยบใต้หล้า",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08 13:02:19",
+      "updated_at": "2026-12-08 13:02:19",
+      "old_link": "https://www.youtube.com/playlist?list=PLTKWel1Q8zac",
+      "new_link": "https://www.youtube.com/playlist?list=PLYRu0YwH3dkc",
+      "copy_text": "[เสียงเก่า] จำลองชะตา สยบใต้หล้า\nhttps://www.youtube.com/playlist?list=PLTKWel1Q8zac\n[เสียงใหม่] จำลองชะตา สยบใต้หล้า\nhttps://www.youtube.com/playlist?list=PLYRu0YwH3dkc"
+    },
     {
       "id": "355d5150-3bc8-446e-8c06-3e17f6a26fe3",
       "code": "189",
