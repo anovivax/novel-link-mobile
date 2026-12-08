@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-08 13:02:19",
+  "generated_at": "2026-12-08 13:02:29",
   "records": [
+    {
+      "id": "cd983a03-624e-4082-b6d2-a91a46dfe630",
+      "code": "191",
+      "title": "กบฏพลิกบัลลังก์ครองแผ่นดิน",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08 13:02:29",
+      "updated_at": "2026-12-08 13:02:29",
+      "old_link": "https://www.youtube.com/playlist?list=PLb8F2YHZVPDY",
+      "new_link": "https://www.youtube.com/playlist?list=PLLh6973q-oMU",
+      "copy_text": "[เสียงเก่า] กบฏพลิกบัลลังก์ครองแผ่นดิน\nhttps://www.youtube.com/playlist?list=PLb8F2YHZVPDY\n[เสียงใหม่] กบฏพลิกบัลลังก์ครองแผ่นดิน\nhttps://www.youtube.com/playlist?list=PLLh6973q-oMU"
+    },
     {
       "id": "0813eb71-41f4-41ed-8e27-776e43907415",
       "code": "190",
