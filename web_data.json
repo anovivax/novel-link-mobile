@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 01:46:51",
+  "generated_at": "2026-12-14 01:47:34",
   "records": [
+    {
+      "id": "97b3d625-3512-4325-9dc3-272725695ca4",
+      "code": "193",
+      "title": "เซียนอมตะเหนือสวรรค์",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 01:47:34",
+      "updated_at": "2026-12-14 01:47:34",
+      "old_link": "https://www.youtube.com/playlist?list=PLaysTrTpv70A",
+      "new_link": "https://www.youtube.com/playlist?list=PLYN6WJlo2q7I",
+      "copy_text": "[เสียงเก่า] เซียนอมตะเหนือสวรรค์\nhttps://www.youtube.com/playlist?list=PLaysTrTpv70A\n[เสียงใหม่] เซียนอมตะเหนือสวรรค์\nhttps://www.youtube.com/playlist?list=PLYN6WJlo2q7I"
+    },
     {
       "id": "cae8dd2a-d271-4cd0-ab94-fe07b5c7b5fc",
       "code": "530",
