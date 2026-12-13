@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-12-14 01:51:39",
+  "generated_at": "2026-12-14 01:52:32",
   "records": [
+    {
+      "id": "52a2873e-fc42-4a0f-ab07-d545a244a7ab",
+      "code": "532",
+      "title": "ระบบแผงลอยสุ่มพิกัดรวย",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 01:52:32",
+      "updated_at": "2026-12-14 01:52:32",
+      "old_link": "https://www.youtube.com/playlist?list=PLeV25w08fXsA",
+      "new_link": "https://www.youtube.com/playlist?list=PLTF6QhEyxw9E",
+      "copy_text": "[เสียงเก่า] ระบบแผงลอยสุ่มพิกัดรวย\nhttps://www.youtube.com/playlist?list=PLeV25w08fXsA\n[เสียงใหม่] ระบบแผงลอยสุ่มพิกัดรวย\nhttps://www.youtube.com/playlist?list=PLTF6QhEyxw9E"
+    },
+    {
+      "id": "1beb3753-fc37-4ec6-9e0a-70e81bd5de8b",
+      "code": "531",
+      "title": "จักรพรรดิไร้พ่ายหวนคืนโลก",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 01:52:23",
+      "updated_at": "2026-12-14 01:52:23",
+      "old_link": "https://www.youtube.com/playlist?list=PLWaTlHWQs17s",
+      "new_link": "https://www.youtube.com/playlist?list=PLXvlU_qJFKh4",
+      "copy_text": "[เสียงเก่า] จักรพรรดิไร้พ่ายหวนคืนโลก\nhttps://www.youtube.com/playlist?list=PLWaTlHWQs17s\n[เสียงใหม่] จักรพรรดิไร้พ่ายหวนคืนโลก\nhttps://www.youtube.com/playlist?list=PLXvlU_qJFKh4"
+    },
+    {
+      "id": "a47db9c8-1adb-4146-831f-159e157488a4",
+      "code": "194",
+      "title": "ระบบยอดเชฟวัยประถม",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 01:52:01",
+      "updated_at": "2026-12-14 01:52:01",
+      "old_link": "https://www.youtube.com/playlist?list=PLR7SBTZCSj8c",
+      "new_link": "https://www.youtube.com/playlist?list=PLO8SJDOZD_Kw",
+      "copy_text": "[เสียงเก่า] ระบบยอดเชฟวัยประถม\nhttps://www.youtube.com/playlist?list=PLR7SBTZCSj8c\n[เสียงใหม่] ระบบยอดเชฟวัยประถม\nhttps://www.youtube.com/playlist?list=PLO8SJDOZD_Kw"
+    },
     {
       "id": "97b3d625-3512-4325-9dc3-272725695ca4",
       "code": "193",
