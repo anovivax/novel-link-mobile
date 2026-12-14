@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 10:54:29",
+  "generated_at": "2026-12-14 10:54:37",
   "records": [
+    {
+      "id": "4848b84b-38c3-4dfa-a021-7fab1b989525",
+      "code": "199",
+      "title": "พู่กันสวรรค์สะบัดสยบภพ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 10:54:37",
+      "updated_at": "2026-12-14 10:54:37",
+      "old_link": "https://www.youtube.com/playlist?list=PLHiARGWFC-t4",
+      "new_link": "https://www.youtube.com/playlist?list=PLTPSSAZZ61tg",
+      "copy_text": "[เสียงเก่า] พู่กันสวรรค์สะบัดสยบภพ\nhttps://www.youtube.com/playlist?list=PLHiARGWFC-t4\n[เสียงใหม่] พู่กันสวรรค์สะบัดสยบภพ\nhttps://www.youtube.com/playlist?list=PLTPSSAZZ61tg"
+    },
     {
       "id": "d0490156-e7c7-4fca-b997-1b48ae81290c",
       "code": "198",
