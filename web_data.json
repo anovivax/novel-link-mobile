@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 10:54:53",
+  "generated_at": "2026-12-14 10:55:01",
   "records": [
+    {
+      "id": "ea7e8896-2811-483f-ac80-f17481c27bcc",
+      "code": "202",
+      "title": "บัญชาการกองทัพกระดูกกลายพันธุ์",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 10:55:01",
+      "updated_at": "2026-12-14 10:55:01",
+      "old_link": "https://www.youtube.com/playlist?list=PLcNEF1v3JmQc",
+      "new_link": "https://www.youtube.com/playlist?list=PLI6eZsGJZGwc",
+      "copy_text": "[เสียงเก่า] บัญชาการกองทัพกระดูกกลายพันธุ์\nhttps://www.youtube.com/playlist?list=PLcNEF1v3JmQc\n[เสียงใหม่] บัญชาการกองทัพกระดูกกลายพันธุ์\nhttps://www.youtube.com/playlist?list=PLI6eZsGJZGwc"
+    },
     {
       "id": "620d1b37-57f0-424d-bcbd-58a9aa09bc8c",
       "code": "201",
