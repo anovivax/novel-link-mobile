@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 10:55:01",
+  "generated_at": "2026-12-14 10:55:09",
   "records": [
+    {
+      "id": "ec0e458b-886d-429a-8cb2-afb244c48f4f",
+      "code": "203",
+      "title": "เปิดโรงประมูลสยบใต้หล้า",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 10:55:09",
+      "updated_at": "2026-12-14 10:55:09",
+      "old_link": "https://www.youtube.com/playlist?list=PLMqjzNn1gO4Q",
+      "new_link": "https://www.youtube.com/playlist?list=PLVQi4U-X0FMI",
+      "copy_text": "[เสียงเก่า] เปิดโรงประมูลสยบใต้หล้า\nhttps://www.youtube.com/playlist?list=PLMqjzNn1gO4Q\n[เสียงใหม่] เปิดโรงประมูลสยบใต้หล้า\nhttps://www.youtube.com/playlist?list=PLVQi4U-X0FMI"
+    },
     {
       "id": "ea7e8896-2811-483f-ac80-f17481c27bcc",
       "code": "202",
