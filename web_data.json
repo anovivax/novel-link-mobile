@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 10:43:39",
+  "generated_at": "2026-12-14 10:43:53",
   "records": [
+    {
+      "id": "a620587f-7186-4fa0-b23b-f1c9b29eda64",
+      "code": "196",
+      "title": "แค่หายใจก็แกร่งขึ้น ผมเลยกลายเป็นเบอร์หนึ่งของโลก",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 10:43:53",
+      "updated_at": "2026-12-14 10:43:53",
+      "old_link": "https://www.youtube.com/playlist?list=PLQBx-zzQML5A",
+      "new_link": "https://www.youtube.com/playlist?list=PLBEtjlAiigx0",
+      "copy_text": "[เสียงเก่า] แค่หายใจก็แกร่งขึ้น ผมเลยกลายเป็นเบอร์หนึ่งของโลก\nhttps://www.youtube.com/playlist?list=PLQBx-zzQML5A\n[เสียงใหม่] แค่หายใจก็แกร่งขึ้น ผมเลยกลายเป็นเบอร์หนึ่งของโลก\nhttps://www.youtube.com/playlist?list=PLBEtjlAiigx0"
+    },
     {
       "id": "96cc2af9-8991-464d-b733-95d78fc76be7",
       "code": "195",
