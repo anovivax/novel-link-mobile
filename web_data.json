@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 10:54:43",
+  "generated_at": "2026-12-14 10:54:53",
   "records": [
+    {
+      "id": "620d1b37-57f0-424d-bcbd-58a9aa09bc8c",
+      "code": "201",
+      "title": "เข้าหน่วยพิเศษล่าผีร้ายสะสมแต้มเพิ่มพลัง",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 10:54:53",
+      "updated_at": "2026-12-14 10:54:53",
+      "old_link": "https://www.youtube.com/playlist?list=PLR6BvIC0exGg",
+      "new_link": "https://www.youtube.com/playlist?list=PLG2mVHgkz9To",
+      "copy_text": "[เสียงเก่า] เข้าหน่วยพิเศษล่าผีร้ายสะสมแต้มเพิ่มพลัง\nhttps://www.youtube.com/playlist?list=PLR6BvIC0exGg\n[เสียงใหม่] เข้าหน่วยพิเศษล่าผีร้ายสะสมแต้มเพิ่มพลัง\nhttps://www.youtube.com/playlist?list=PLG2mVHgkz9To"
+    },
     {
       "id": "f29f6eee-9f30-45ab-8ebb-3e0d6307071c",
       "code": "200",
