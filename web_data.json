@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 10:43:53",
+  "generated_at": "2026-12-14 10:53:07",
   "records": [
+    {
+      "id": "0d071ca6-fce0-4ad1-82d3-ac64b6b3759a",
+      "code": "314",
+      "title": "ระบบเข้าใจผิดคิดว่าข้าอ่อน",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 10:53:07",
+      "updated_at": "2026-12-14 10:53:07",
+      "old_link": "https://www.youtube.com/playlist?list=PLGbq8NBQ-O9I",
+      "new_link": "https://www.youtube.com/playlist?list=PLSSQeTNYyKbA",
+      "copy_text": "[เสียงเก่า] ระบบเข้าใจผิดคิดว่าข้าอ่อน\nhttps://www.youtube.com/playlist?list=PLGbq8NBQ-O9I\n[เสียงใหม่] ระบบเข้าใจผิดคิดว่าข้าอ่อน\nhttps://www.youtube.com/playlist?list=PLSSQeTNYyKbA"
+    },
     {
       "id": "a620587f-7186-4fa0-b23b-f1c9b29eda64",
       "code": "196",
