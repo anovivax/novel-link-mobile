@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 10:54:21",
+  "generated_at": "2026-12-14 10:54:29",
   "records": [
+    {
+      "id": "d0490156-e7c7-4fca-b997-1b48ae81290c",
+      "code": "198",
+      "title": "ระบบเติมเงินสะท้านแดนเซียน",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 10:54:29",
+      "updated_at": "2026-12-14 10:54:29",
+      "old_link": "https://www.youtube.com/playlist?list=PLSRKLaHaldjY",
+      "new_link": "https://www.youtube.com/playlist?list=PLHyJbZmekT_M",
+      "copy_text": "[เสียงเก่า] ระบบเติมเงินสะท้านแดนเซียน\nhttps://www.youtube.com/playlist?list=PLSRKLaHaldjY\n[เสียงใหม่] ระบบเติมเงินสะท้านแดนเซียน\nhttps://www.youtube.com/playlist?list=PLHyJbZmekT_M"
+    },
     {
       "id": "92b0872b-29f7-409e-9858-273eb7215e06",
       "code": "197",
