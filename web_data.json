@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-14 10:43:24",
+  "generated_at": "2026-12-14 10:43:39",
   "records": [
+    {
+      "id": "96cc2af9-8991-464d-b733-95d78fc76be7",
+      "code": "195",
+      "title": "ป้อมปราการไร้พ่ายในวันสิ้นโลก",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 10:43:39",
+      "updated_at": "2026-12-14 10:43:39",
+      "old_link": "https://www.youtube.com/playlist?list=PLCY_zDZIRrCk",
+      "new_link": "https://www.youtube.com/playlist?list=PLTO1Vesw88p0",
+      "copy_text": "[เสียงเก่า] ป้อมปราการไร้พ่ายในวันสิ้นโลก\nhttps://www.youtube.com/playlist?list=PLCY_zDZIRrCk\n[เสียงใหม่] ป้อมปราการไร้พ่ายในวันสิ้นโลก\nhttps://www.youtube.com/playlist?list=PLTO1Vesw88p0"
+    },
     {
       "id": "8f298a03-d22e-46c3-a632-caddb7a6bf35",
       "code": "313",
