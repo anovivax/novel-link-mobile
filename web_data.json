@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-17 00:42:46",
+  "generated_at": "2026-12-17 00:42:51",
   "records": [
+    {
+      "id": "4711cd0c-9bd1-4a98-ac21-32ece29d2832",
+      "code": "205",
+      "title": "ระบบเขตแดนเทพไร้พ่าย",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-17",
+      "created_at": "2026-12-17 00:42:51",
+      "updated_at": "2026-12-17 00:42:51",
+      "old_link": "https://www.youtube.com/playlist?list=PLa-i7dZHslHo",
+      "new_link": "https://www.youtube.com/playlist?list=PLBIqCosWOkFw",
+      "copy_text": "[เสียงเก่า] ระบบเขตแดนเทพไร้พ่าย\nhttps://www.youtube.com/playlist?list=PLa-i7dZHslHo\n[เสียงใหม่] ระบบเขตแดนเทพไร้พ่าย\nhttps://www.youtube.com/playlist?list=PLBIqCosWOkFw"
+    },
     {
       "id": "226ff7bb-090d-4ae5-a895-ab977b931dbc",
       "code": "540",
