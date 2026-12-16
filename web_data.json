@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-17 00:42:51",
+  "generated_at": "2026-12-17 00:42:58",
   "records": [
+    {
+      "id": "7e125a28-59af-4ee5-812b-f41499f8eebc",
+      "code": "206",
+      "title": "ข้ามภพฝึกวิชาจนบรรลุขั้นสร้างโลก",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-17",
+      "created_at": "2026-12-17 00:42:58",
+      "updated_at": "2026-12-17 00:42:58",
+      "old_link": "https://www.youtube.com/playlist?list=PLVr1ptwkVxLo",
+      "new_link": "https://www.youtube.com/playlist?list=PLJ0yKgEWdmb4",
+      "copy_text": "[เสียงเก่า] ข้ามภพฝึกวิชาจนบรรลุขั้นสร้างโลก\nhttps://www.youtube.com/playlist?list=PLVr1ptwkVxLo\n[เสียงใหม่] ข้ามภพฝึกวิชาจนบรรลุขั้นสร้างโลก\nhttps://www.youtube.com/playlist?list=PLJ0yKgEWdmb4"
+    },
     {
       "id": "4711cd0c-9bd1-4a98-ac21-32ece29d2832",
       "code": "205",
