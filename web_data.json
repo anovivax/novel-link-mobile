@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-19 00:49:43",
+  "generated_at": "2026-12-19 00:49:57",
   "records": [
+    {
+      "id": "f6a07474-9b0f-4fb4-a44b-bfcaf6219122",
+      "code": "207",
+      "title": "พลิกชีวิตด้วยสมองอัจฉริยะ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19 00:49:57",
+      "updated_at": "2026-12-19 00:49:57",
+      "old_link": "https://www.youtube.com/playlist?list=PLHoJ2Tid-wdU",
+      "new_link": "https://www.youtube.com/playlist?list=PLET1FygLCPJw",
+      "copy_text": "[เสียงเก่า] พลิกชีวิตด้วยสมองอัจฉริยะ\nhttps://www.youtube.com/playlist?list=PLHoJ2Tid-wdU\n[เสียงใหม่] พลิกชีวิตด้วยสมองอัจฉริยะ\nhttps://www.youtube.com/playlist?list=PLET1FygLCPJw"
+    },
     {
       "id": "c2e2a4a5-28e0-4c44-90ee-d948cd3abb77",
       "code": "543",
