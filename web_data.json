@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-21 02:34:44",
+  "generated_at": "2026-12-21 02:34:52",
   "records": [
+    {
+      "id": "0664b071-42fb-4068-be70-55c6de7ddb9c",
+      "code": "211",
+      "title": "พลิกชะตาด้วยโอสถสวรรค์",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 02:34:52",
+      "updated_at": "2026-12-21 02:34:52",
+      "old_link": "https://www.youtube.com/playlist?list=PLN8n3XMfAyow",
+      "new_link": "https://www.youtube.com/playlist?list=PLIADK67Je4gg",
+      "copy_text": "[เสียงเก่า] พลิกชะตาด้วยโอสถสวรรค์\nhttps://www.youtube.com/playlist?list=PLN8n3XMfAyow\n[เสียงใหม่] พลิกชะตาด้วยโอสถสวรรค์\nhttps://www.youtube.com/playlist?list=PLIADK67Je4gg"
+    },
     {
       "id": "a4208fa2-8532-4465-961b-52103efcde95",
       "code": "210",
