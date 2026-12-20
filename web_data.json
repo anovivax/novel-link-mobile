@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-21 02:37:11",
+  "generated_at": "2026-12-21 02:37:59",
   "records": [
+    {
+      "id": "abc2bb9d-e0aa-4ad7-a5a9-d194283c747c",
+      "code": "337",
+      "title": "เกิดใหม่ชาตินี้ข้าคือจักรพรรดินี",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 02:37:59",
+      "updated_at": "2026-12-21 02:37:59",
+      "old_link": "https://www.youtube.com/playlist?list=PLDW62-48fBGQ",
+      "new_link": "https://www.youtube.com/playlist?list=PLb4QGyLvgbQo",
+      "copy_text": "[เสียงเก่า] เกิดใหม่ชาตินี้ข้าคือจักรพรรดินี\nhttps://www.youtube.com/playlist?list=PLDW62-48fBGQ\n[เสียงใหม่] เกิดใหม่ชาตินี้ข้าคือจักรพรรดินี\nhttps://www.youtube.com/playlist?list=PLb4QGyLvgbQo"
+    },
     {
       "id": "9db4f1e0-b607-43c8-873f-32480357c29a",
       "code": "336",
