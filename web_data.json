@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-21 02:34:20",
+  "generated_at": "2026-12-21 02:34:29",
   "records": [
+    {
+      "id": "d6ea6daf-49d2-4360-8ed5-9acf12495f55",
+      "code": "331",
+      "title": "บันทึกรักรุ่นพี่ดาวมหาลัย",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 02:34:29",
+      "updated_at": "2026-12-21 02:34:29",
+      "old_link": "https://www.youtube.com/playlist?list=PLIC4W8cgVnts",
+      "new_link": "https://www.youtube.com/playlist?list=PLNp1Jhi40mBs",
+      "copy_text": "[เสียงเก่า] บันทึกรักรุ่นพี่ดาวมหาลัย\nhttps://www.youtube.com/playlist?list=PLIC4W8cgVnts\n[เสียงใหม่] บันทึกรักรุ่นพี่ดาวมหาลัย\nhttps://www.youtube.com/playlist?list=PLNp1Jhi40mBs"
+    },
     {
       "id": "c44e45ee-4887-4f2e-930f-6a9726520e8c",
       "code": "330",
