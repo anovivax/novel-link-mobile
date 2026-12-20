@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-21 02:34:52",
+  "generated_at": "2026-12-21 02:34:58",
   "records": [
+    {
+      "id": "0e373593-0914-4f6d-8a38-86fc475ae5a2",
+      "code": "212",
+      "title": "ระบบอัญเชิญทัพสะท้านภพ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 02:34:58",
+      "updated_at": "2026-12-21 02:34:58",
+      "old_link": "https://www.youtube.com/playlist?list=PLQAL44QIddSs",
+      "new_link": "https://www.youtube.com/playlist?list=PLEvclublaFHE",
+      "copy_text": "[เสียงเก่า] ระบบอัญเชิญทัพสะท้านภพ\nhttps://www.youtube.com/playlist?list=PLQAL44QIddSs\n[เสียงใหม่] ระบบอัญเชิญทัพสะท้านภพ\nhttps://www.youtube.com/playlist?list=PLEvclublaFHE"
+    },
     {
       "id": "0664b071-42fb-4068-be70-55c6de7ddb9c",
       "code": "211",
