@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-21 02:35:13",
+  "generated_at": "2026-12-21 02:35:21",
   "records": [
+    {
+      "id": "30c54709-91dd-4181-84c8-45a1f45ce66e",
+      "code": "546",
+      "title": "ระบบอัญเชิญจักรพรรดิสวรรค์",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 02:35:21",
+      "updated_at": "2026-12-21 02:35:21",
+      "old_link": "https://www.youtube.com/playlist?list=PLF9mgpqTny8c",
+      "new_link": "https://www.youtube.com/playlist?list=PLThsc0-X6Qe0",
+      "copy_text": "[เสียงเก่า] ระบบอัญเชิญจักรพรรดิสวรรค์\nhttps://www.youtube.com/playlist?list=PLF9mgpqTny8c\n[เสียงใหม่] ระบบอัญเชิญจักรพรรดิสวรรค์\nhttps://www.youtube.com/playlist?list=PLThsc0-X6Qe0"
+    },
     {
       "id": "9cb33daa-9bfd-4c8d-b50d-85ac253eb8ef",
       "code": "545",
