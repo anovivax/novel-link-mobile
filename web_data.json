@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-21 02:34:34",
+  "generated_at": "2026-12-21 02:34:44",
   "records": [
+    {
+      "id": "a4208fa2-8532-4465-961b-52103efcde95",
+      "code": "210",
+      "title": "กระบี่เซียนสะท้านภพ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 02:34:44",
+      "updated_at": "2026-12-21 02:34:44",
+      "old_link": "https://www.youtube.com/playlist?list=PLRw7_zu-5kIQ",
+      "new_link": "https://www.youtube.com/playlist?list=PLA1a6cj_QaMU",
+      "copy_text": "[เสียงเก่า] กระบี่เซียนสะท้านภพ\nhttps://www.youtube.com/playlist?list=PLRw7_zu-5kIQ\n[เสียงใหม่] กระบี่เซียนสะท้านภพ\nhttps://www.youtube.com/playlist?list=PLA1a6cj_QaMU"
+    },
     {
       "id": "322c9a7f-d739-4748-8333-86888595ccce",
       "code": "332",
