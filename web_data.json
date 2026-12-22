@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-22 09:37:39",
+  "generated_at": "2026-12-22 09:37:52",
   "records": [
+    {
+      "id": "3fbf00a5-c130-4048-9b44-22dab8cf8e92",
+      "code": "213",
+      "title": "ส่งมอบระบบให้ประเทศ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-22",
+      "created_at": "2026-12-22 09:37:52",
+      "updated_at": "2026-12-22 09:37:52",
+      "old_link": "https://www.youtube.com/playlist?list=PLYA1-PLbcTwc",
+      "new_link": "https://www.youtube.com/playlist?list=PLCdnJjRsMPA8",
+      "copy_text": "[เสียงเก่า] ส่งมอบระบบให้ประเทศ\nhttps://www.youtube.com/playlist?list=PLYA1-PLbcTwc\n[เสียงใหม่] ส่งมอบระบบให้ประเทศ\nhttps://www.youtube.com/playlist?list=PLCdnJjRsMPA8"
+    },
     {
       "id": "b6c8b338-782f-476c-941a-f67905c3f967",
       "code": "342",
