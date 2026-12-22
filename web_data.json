@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-22 09:37:25",
+  "generated_at": "2026-12-22 09:37:39",
   "records": [
+    {
+      "id": "b6c8b338-782f-476c-941a-f67905c3f967",
+      "code": "342",
+      "title": "กระบี่ต้องห้ามสะบั้นสวรรค์",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-22",
+      "created_at": "2026-12-22 09:37:39",
+      "updated_at": "2026-12-22 09:37:39",
+      "old_link": "https://www.youtube.com/playlist?list=PLCKstw-jLQ_s",
+      "new_link": "https://www.youtube.com/playlist?list=PLboKOHG2aCuU",
+      "copy_text": "[เสียงเก่า] กระบี่ต้องห้ามสะบั้นสวรรค์\nhttps://www.youtube.com/playlist?list=PLCKstw-jLQ_s\n[เสียงใหม่] กระบี่ต้องห้ามสะบั้นสวรรค์\nhttps://www.youtube.com/playlist?list=PLboKOHG2aCuU"
+    },
     {
       "id": "a3dc7da5-3bc6-4ae0-a93f-8685440cc5f2",
       "code": "341",
