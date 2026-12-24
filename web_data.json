@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-24 09:52:07",
+  "generated_at": "2026-12-24 09:53:02",
   "records": [
+    {
+      "id": "f0b34b45-e6a5-40d4-9d21-73d80676c84d",
+      "code": "218",
+      "title": "หนึ่งคนหนึ่งดาบสะท้านหมื่นพิภพ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-24",
+      "created_at": "2026-12-24 09:53:01",
+      "updated_at": "2026-12-24 09:53:01",
+      "old_link": "https://www.youtube.com/playlist?list=PLOGkGNlBJbgQ",
+      "new_link": "https://www.youtube.com/playlist?list=PLF3NGitCgc3Q",
+      "copy_text": "[เสียงเก่า] หนึ่งคนหนึ่งดาบสะท้านหมื่นพิภพ\nhttps://www.youtube.com/playlist?list=PLOGkGNlBJbgQ\n[เสียงใหม่] หนึ่งคนหนึ่งดาบสะท้านหมื่นพิภพ\nhttps://www.youtube.com/playlist?list=PLF3NGitCgc3Q"
+    },
     {
       "id": "93f83a97-9841-4499-992a-7efb11053615",
       "code": "552",
