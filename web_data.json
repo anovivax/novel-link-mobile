@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-26 22:28:34",
+  "generated_at": "2026-12-26 22:28:46",
   "records": [
+    {
+      "id": "f2d883a7-620f-47f3-8298-79b1b4a71d9d",
+      "code": "220",
+      "title": "บรรพชนสยบหมื่นภพ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-26",
+      "created_at": "2026-12-26 22:28:46",
+      "updated_at": "2026-12-26 22:28:46",
+      "old_link": "https://www.youtube.com/playlist?list=PLf-TF2vElStE",
+      "new_link": "https://www.youtube.com/playlist?list=PLXRKTuEbDA0c",
+      "copy_text": "[เสียงเก่า] บรรพชนสยบหมื่นภพ\nhttps://www.youtube.com/playlist?list=PLf-TF2vElStE\n[เสียงใหม่] บรรพชนสยบหมื่นภพ\nhttps://www.youtube.com/playlist?list=PLXRKTuEbDA0c"
+    },
     {
       "id": "fcd03713-ba9d-4598-97ee-9c24732f5431",
       "code": "355",
