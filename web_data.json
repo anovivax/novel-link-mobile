@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-26 22:28:46",
+  "generated_at": "2026-12-26 22:28:59",
   "records": [
+    {
+      "id": "dde6c7e8-0914-45c0-8b7a-9113edcfc6d3",
+      "code": "221",
+      "title": "สร้างองค์กรเงาพิชิตหมื่นภพ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-26",
+      "created_at": "2026-12-26 22:28:59",
+      "updated_at": "2026-12-26 22:28:59",
+      "old_link": "https://www.youtube.com/playlist?list=PLHvCShsBZmgg",
+      "new_link": "https://www.youtube.com/playlist?list=PLQ-D9SXq85O0",
+      "copy_text": "[เสียงเก่า] สร้างองค์กรเงาพิชิตหมื่นภพ\nhttps://www.youtube.com/playlist?list=PLHvCShsBZmgg\n[เสียงใหม่] สร้างองค์กรเงาพิชิตหมื่นภพ\nhttps://www.youtube.com/playlist?list=PLQ-D9SXq85O0"
+    },
     {
       "id": "f2d883a7-620f-47f3-8298-79b1b4a71d9d",
       "code": "220",
