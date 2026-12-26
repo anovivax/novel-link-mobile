@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-26 22:29:22",
+  "generated_at": "2026-12-26 22:29:29",
   "records": [
+    {
+      "id": "47346cdb-d587-4c11-abcb-5fdc0092b741",
+      "code": "568",
+      "title": "เกมเอาชีวิตรอดฉันสร้างมหาทวีปลอยฟ้า",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2026-12-26",
+      "created_at": "2026-12-26 22:29:29",
+      "updated_at": "2026-12-26 22:29:29",
+      "old_link": "https://www.youtube.com/playlist?list=PLZvXJzbldVEI",
+      "new_link": "https://www.youtube.com/playlist?list=PLHe_jVozABjE",
+      "copy_text": "[เสียงเก่า] เกมเอาชีวิตรอดฉันสร้างมหาทวีปลอยฟ้า\nhttps://www.youtube.com/playlist?list=PLZvXJzbldVEI\n[เสียงใหม่] เกมเอาชีวิตรอดฉันสร้างมหาทวีปลอยฟ้า\nhttps://www.youtube.com/playlist?list=PLHe_jVozABjE"
+    },
     {
       "id": "03c0034f-d256-4da4-adc1-2d10c18c0a29",
       "code": "567",
