@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-28 10:22:34",
+  "generated_at": "2026-12-28 10:22:40",
   "records": [
+    {
+      "id": "fecd4ceb-3776-4807-bbf5-7f3fb79b16e9",
+      "code": "358",
+      "title": "ร้านค้ามิติเปิดวิถี เซียน",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28 10:22:40",
+      "updated_at": "2026-12-28 10:22:40",
+      "old_link": "https://www.youtube.com/playlist?list=PLWT6mfZB80ZQ",
+      "new_link": "https://www.youtube.com/playlist?list=PLdxNtvhY2Eoc",
+      "copy_text": "[เสียงเก่า] ร้านค้ามิติเปิดวิถี เซียน\nhttps://www.youtube.com/playlist?list=PLWT6mfZB80ZQ\n[เสียงใหม่] ร้านค้ามิติเปิดวิถี เซียน\nhttps://www.youtube.com/playlist?list=PLdxNtvhY2Eoc"
+    },
     {
       "id": "7b5bec9f-953b-4b42-830a-97741412f47f",
       "code": "357",
