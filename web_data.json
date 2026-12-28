@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-28 10:23:48",
+  "generated_at": "2026-12-28 10:23:56",
   "records": [
+    {
+      "id": "c731b85b-d4b0-4b0e-a49f-30b80dfdd11c",
+      "code": "363",
+      "title": "ระบบอัญเชิญเทพสงครามโบราณ",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28 10:23:56",
+      "updated_at": "2026-12-28 10:23:56",
+      "old_link": "https://www.youtube.com/playlist?list=PLTsxjVL1OWmg",
+      "new_link": "https://www.youtube.com/playlist?list=PLMxh_ROEfMM0",
+      "copy_text": "[เสียงเก่า] ระบบอัญเชิญเทพสงครามโบราณ\nhttps://www.youtube.com/playlist?list=PLTsxjVL1OWmg\n[เสียงใหม่] ระบบอัญเชิญเทพสงครามโบราณ\nhttps://www.youtube.com/playlist?list=PLMxh_ROEfMM0"
+    },
     {
       "id": "bbc2cfd1-6a83-49b1-bd02-7cf3d25fb08f",
       "code": "362",
