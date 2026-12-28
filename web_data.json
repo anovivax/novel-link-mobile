@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-28 10:23:08",
+  "generated_at": "2026-12-28 10:23:18",
   "records": [
+    {
+      "id": "1bca5b90-2c7c-441b-93dd-3369f4780f8d",
+      "code": "361",
+      "title": "รับศิษย์ชะตาสยบสวรรค์",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28 10:23:18",
+      "updated_at": "2026-12-28 10:23:18",
+      "old_link": "https://www.youtube.com/playlist?list=PLfWz_7Jw7rjo",
+      "new_link": "https://www.youtube.com/playlist?list=PLbJlNs9AGYyU",
+      "copy_text": "[เสียงเก่า] รับศิษย์ชะตาสยบสวรรค์\nhttps://www.youtube.com/playlist?list=PLfWz_7Jw7rjo\n[เสียงใหม่] รับศิษย์ชะตาสยบสวรรค์\nhttps://www.youtube.com/playlist?list=PLbJlNs9AGYyU"
+    },
     {
       "id": "819696d3-1fbc-4c31-90be-0964b8b0b78e",
       "code": "360",
