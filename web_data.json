@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-28 10:22:40",
+  "generated_at": "2026-12-28 10:22:45",
   "records": [
+    {
+      "id": "25642eef-2319-4ffe-9265-a62ab3ddee45",
+      "code": "223",
+      "title": "ระบบบัญชาทัพ กำราบแปดทิศ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28 10:22:45",
+      "updated_at": "2026-12-28 10:22:45",
+      "old_link": "https://www.youtube.com/playlist?list=PLJ2OauqR1eSI",
+      "new_link": "https://www.youtube.com/playlist?list=PLep_f1xXLZ6U",
+      "copy_text": "[เสียงเก่า] ระบบบัญชาทัพ กำราบแปดทิศ\nhttps://www.youtube.com/playlist?list=PLJ2OauqR1eSI\n[เสียงใหม่] ระบบบัญชาทัพ กำราบแปดทิศ\nhttps://www.youtube.com/playlist?list=PLep_f1xXLZ6U"
+    },
     {
       "id": "fecd4ceb-3776-4807-bbf5-7f3fb79b16e9",
       "code": "358",
