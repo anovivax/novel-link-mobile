@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:44:17",
+  "generated_at": "2027-01-01 21:44:22",
   "records": [
+    {
+      "id": "91f7af94-a1cc-497a-b4e8-80cac453939d",
+      "code": "381",
+      "title": "บันทึกพลิกชะตาพันภพ",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:44:22",
+      "updated_at": "2027-01-01 21:44:22",
+      "old_link": "https://www.youtube.com/playlist?list=PLKqu_gnnQ28M",
+      "new_link": "https://www.youtube.com/playlist?list=PLTqYi5mL4_w4",
+      "copy_text": "[เสียงเก่า] บันทึกพลิกชะตาพันภพ\nhttps://www.youtube.com/playlist?list=PLKqu_gnnQ28M\n[เสียงใหม่] บันทึกพลิกชะตาพันภพ\nhttps://www.youtube.com/playlist?list=PLTqYi5mL4_w4"
+    },
     {
       "id": "7d29cf19-46dc-4714-ad8d-776c39946651",
       "code": "380",
