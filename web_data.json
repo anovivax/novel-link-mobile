@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:43:05",
+  "generated_at": "2027-01-01 21:43:13",
   "records": [
+    {
+      "id": "114e4812-46b5-47ae-b8d0-f5c8775f775f",
+      "code": "370",
+      "title": "หนึ่งหยวนพลิกพลังยุทธ์",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:43:13",
+      "updated_at": "2027-01-01 21:43:13",
+      "old_link": "https://www.youtube.com/playlist?list=PLYH2M-zi41SI",
+      "new_link": "https://www.youtube.com/playlist?list=PLHsalM5Eahgw",
+      "copy_text": "[เสียงเก่า] หนึ่งหยวนพลิกพลังยุทธ์\nhttps://www.youtube.com/playlist?list=PLYH2M-zi41SI\n[เสียงใหม่] หนึ่งหยวนพลิกพลังยุทธ์\nhttps://www.youtube.com/playlist?list=PLHsalM5Eahgw"
+    },
     {
       "id": "02025dc8-d54d-449a-9b73-8c650ecd663d",
       "code": "369",
