@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:44:55",
+  "generated_at": "2027-01-01 21:45:01",
   "records": [
+    {
+      "id": "90d4ea38-1382-4719-b423-65682467694a",
+      "code": "386",
+      "title": "มหาจอมเวทผู้ไร้เทียมทาน",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:01",
+      "updated_at": "2027-01-01 21:45:01",
+      "old_link": "https://www.youtube.com/playlist?list=PLbsiqSEhVDb0",
+      "new_link": "https://www.youtube.com/playlist?list=PLAlpDFthexyw",
+      "copy_text": "[เสียงเก่า] มหาจอมเวทผู้ไร้เทียมทาน\nhttps://www.youtube.com/playlist?list=PLbsiqSEhVDb0\n[เสียงใหม่] มหาจอมเวทผู้ไร้เทียมทาน\nhttps://www.youtube.com/playlist?list=PLAlpDFthexyw"
+    },
     {
       "id": "e193d0ed-1516-4702-92f5-05b37101f0c7",
       "code": "385",
