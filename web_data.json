@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:36",
+  "generated_at": "2027-01-01 21:45:41",
   "records": [
+    {
+      "id": "be9358f8-c9cc-4d06-a1bf-7930499fcbb1",
+      "code": "233",
+      "title": "วันสิ้นโลกกับระบบคืนเสบียงหมื่นเท่า",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:41",
+      "updated_at": "2027-01-01 21:45:41",
+      "old_link": "https://www.youtube.com/playlist?list=PLeTLLVt3uigM",
+      "new_link": "https://www.youtube.com/playlist?list=PLOxLafB6a7Yg",
+      "copy_text": "[เสียงเก่า] วันสิ้นโลกกับระบบคืนเสบียงหมื่นเท่า\nhttps://www.youtube.com/playlist?list=PLeTLLVt3uigM\n[เสียงใหม่] วันสิ้นโลกกับระบบคืนเสบียงหมื่นเท่า\nhttps://www.youtube.com/playlist?list=PLOxLafB6a7Yg"
+    },
     {
       "id": "769eca57-d1cc-475c-8a35-9c36ab061c95",
       "code": "232",
