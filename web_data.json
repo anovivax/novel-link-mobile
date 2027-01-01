@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:44:22",
+  "generated_at": "2027-01-01 21:44:27",
   "records": [
+    {
+      "id": "e1736eaa-e724-428d-bf9d-99e3e8a0ff8f",
+      "code": "382",
+      "title": "ภารกิจทวงแค้นไร้ปรานี",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:44:27",
+      "updated_at": "2027-01-01 21:44:27",
+      "old_link": "https://www.youtube.com/playlist?list=PLfPGdwpPanwc",
+      "new_link": "https://www.youtube.com/playlist?list=PLb1y2cdBsbFw",
+      "copy_text": "[เสียงเก่า] ภารกิจทวงแค้นไร้ปรานี\nhttps://www.youtube.com/playlist?list=PLfPGdwpPanwc\n[เสียงใหม่] ภารกิจทวงแค้นไร้ปรานี\nhttps://www.youtube.com/playlist?list=PLb1y2cdBsbFw"
+    },
     {
       "id": "91f7af94-a1cc-497a-b4e8-80cac453939d",
       "code": "381",
