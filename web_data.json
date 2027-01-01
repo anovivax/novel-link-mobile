@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:27",
+  "generated_at": "2027-01-01 21:45:31",
   "records": [
+    {
+      "id": "d7d457ee-9699-4823-9f1e-3d2a0f9144f5",
+      "code": "231",
+      "title": "จักรพรรดิเซียนล้างบางระบบ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:31",
+      "updated_at": "2027-01-01 21:45:31",
+      "old_link": "https://www.youtube.com/playlist?list=PLV4DcWmpmVeA",
+      "new_link": "https://www.youtube.com/playlist?list=PLWX_Tm87LOh4",
+      "copy_text": "[เสียงเก่า] จักรพรรดิเซียนล้างบางระบบ\nhttps://www.youtube.com/playlist?list=PLV4DcWmpmVeA\n[เสียงใหม่] จักรพรรดิเซียนล้างบางระบบ\nhttps://www.youtube.com/playlist?list=PLWX_Tm87LOh4"
+    },
     {
       "id": "cc21a105-ce85-4200-9c18-6a3b8ed59218",
       "code": "230",
