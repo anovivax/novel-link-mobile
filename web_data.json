@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:46",
+  "generated_at": "2027-01-01 21:45:52",
   "records": [
+    {
+      "id": "4249aef3-00ba-47c7-9aed-762b16a3a481",
+      "code": "586",
+      "title": "จดหมายข้ามภพพลิกชะตาฟ้าดิน",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:52",
+      "updated_at": "2027-01-01 21:45:52",
+      "old_link": "https://www.youtube.com/playlist?list=PLU2vS_7H_Eyw",
+      "new_link": "https://www.youtube.com/playlist?list=PLB_QzHqZsctY",
+      "copy_text": "[เสียงเก่า] จดหมายข้ามภพพลิกชะตาฟ้าดิน\nhttps://www.youtube.com/playlist?list=PLU2vS_7H_Eyw\n[เสียงใหม่] จดหมายข้ามภพพลิกชะตาฟ้าดิน\nhttps://www.youtube.com/playlist?list=PLB_QzHqZsctY"
+    },
     {
       "id": "1756d561-26a1-4768-8def-5bc35b2f193d",
       "code": "234",
