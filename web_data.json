@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:01",
+  "generated_at": "2027-01-01 21:45:06",
   "records": [
+    {
+      "id": "7e7a6d16-ccf5-48bb-83c9-5bc0fc09a7c1",
+      "code": "387",
+      "title": "แลกเปลี่ยนศิลาสู่ราชันเซียน",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:06",
+      "updated_at": "2027-01-01 21:45:06",
+      "old_link": "https://www.youtube.com/playlist?list=PLOadnCt5B4MA",
+      "new_link": "https://www.youtube.com/playlist?list=PLLRBAWi9xNoM",
+      "copy_text": "[เสียงเก่า] แลกเปลี่ยนศิลาสู่ราชันเซียน\nhttps://www.youtube.com/playlist?list=PLOadnCt5B4MA\n[เสียงใหม่] แลกเปลี่ยนศิลาสู่ราชันเซียน\nhttps://www.youtube.com/playlist?list=PLLRBAWi9xNoM"
+    },
     {
       "id": "90d4ea38-1382-4719-b423-65682467694a",
       "code": "386",
