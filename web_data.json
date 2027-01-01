@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:44:27",
+  "generated_at": "2027-01-01 21:44:32",
   "records": [
+    {
+      "id": "fda13275-ab7f-453c-9449-22486556521f",
+      "code": "383",
+      "title": "เพลิงพิพากษาข้ามภพ",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:44:32",
+      "updated_at": "2027-01-01 21:44:32",
+      "old_link": "https://www.youtube.com/playlist?list=PLJ7ZNsdK1W3w",
+      "new_link": "https://www.youtube.com/playlist?list=PLMFVqiyIFF8o",
+      "copy_text": "[เสียงเก่า] เพลิงพิพากษาข้ามภพ\nhttps://www.youtube.com/playlist?list=PLJ7ZNsdK1W3w\n[เสียงใหม่] เพลิงพิพากษาข้ามภพ\nhttps://www.youtube.com/playlist?list=PLMFVqiyIFF8o"
+    },
     {
       "id": "e1736eaa-e724-428d-bf9d-99e3e8a0ff8f",
       "code": "382",
