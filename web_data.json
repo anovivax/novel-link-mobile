@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:17",
+  "generated_at": "2027-01-01 21:45:22",
   "records": [
+    {
+      "id": "60526c4a-6116-4929-a334-f9897f4b7e9a",
+      "code": "229",
+      "title": "คัมภีร์โกลาหลสยบสวรรค์",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:22",
+      "updated_at": "2027-01-01 21:45:22",
+      "old_link": "https://www.youtube.com/playlist?list=PLQTYEnJk96kQ",
+      "new_link": "https://www.youtube.com/playlist?list=PLYiAUwL_VQp0",
+      "copy_text": "[เสียงเก่า] คัมภีร์โกลาหลสยบสวรรค์\nhttps://www.youtube.com/playlist?list=PLQTYEnJk96kQ\n[เสียงใหม่] คัมภีร์โกลาหลสยบสวรรค์\nhttps://www.youtube.com/playlist?list=PLYiAUwL_VQp0"
+    },
     {
       "id": "734e9675-d494-4715-8759-a3c45747d809",
       "code": "389",
