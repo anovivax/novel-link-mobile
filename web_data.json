@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:43:44",
+  "generated_at": "2027-01-01 21:43:49",
   "records": [
+    {
+      "id": "1fc54bc1-4403-43b6-a450-3995e386c672",
+      "code": "376",
+      "title": "ทะลุมิติดับแค้นทันใจ",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:43:49",
+      "updated_at": "2027-01-01 21:43:49",
+      "old_link": "https://www.youtube.com/playlist?list=PLNs1CwwGpKhc",
+      "new_link": "https://www.youtube.com/playlist?list=PLau0g1BdwhBE",
+      "copy_text": "[เสียงเก่า] ทะลุมิติดับแค้นทันใจ\nhttps://www.youtube.com/playlist?list=PLNs1CwwGpKhc\n[เสียงใหม่] ทะลุมิติดับแค้นทันใจ\nhttps://www.youtube.com/playlist?list=PLau0g1BdwhBE"
+    },
     {
       "id": "893ae1ac-0244-4fcf-97ce-8ceaf00e152a",
       "code": "375",
