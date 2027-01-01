@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:43:20",
+  "generated_at": "2027-01-01 21:43:26",
   "records": [
+    {
+      "id": "c5462a3c-69b8-4183-b8b1-c665a73e3c93",
+      "code": "372",
+      "title": "ระบบแก้ไขโลกบิดเบี้ยว",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:43:26",
+      "updated_at": "2027-01-01 21:43:26",
+      "old_link": "https://www.youtube.com/playlist?list=PLIL27kxM7JHY",
+      "new_link": "https://www.youtube.com/playlist?list=PLYLZw_T0ATys",
+      "copy_text": "[เสียงเก่า] ระบบแก้ไขโลกบิดเบี้ยว\nhttps://www.youtube.com/playlist?list=PLIL27kxM7JHY\n[เสียงใหม่] ระบบแก้ไขโลกบิดเบี้ยว\nhttps://www.youtube.com/playlist?list=PLYLZw_T0ATys"
+    },
     {
       "id": "d22eb6f2-af90-4daf-8b24-4da6989b789d",
       "code": "371",
