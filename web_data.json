@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:41",
+  "generated_at": "2027-01-01 21:45:46",
   "records": [
+    {
+      "id": "1756d561-26a1-4768-8def-5bc35b2f193d",
+      "code": "234",
+      "title": "วิถีเซียนสะบั้นฟ้า",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:46",
+      "updated_at": "2027-01-01 21:45:46",
+      "old_link": "https://www.youtube.com/playlist?list=PLCWI1Sno5uIc",
+      "new_link": "https://www.youtube.com/playlist?list=PLSw1ZoFs5FVU",
+      "copy_text": "[เสียงเก่า] วิถีเซียนสะบั้นฟ้า\nhttps://www.youtube.com/playlist?list=PLCWI1Sno5uIc\n[เสียงใหม่] วิถีเซียนสะบั้นฟ้า\nhttps://www.youtube.com/playlist?list=PLSw1ZoFs5FVU"
+    },
     {
       "id": "be9358f8-c9cc-4d06-a1bf-7930499fcbb1",
       "code": "233",
