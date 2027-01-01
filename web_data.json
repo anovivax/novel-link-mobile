@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:44:06",
+  "generated_at": "2027-01-01 21:44:12",
   "records": [
+    {
+      "id": "fed310ef-caf5-42f7-8d83-46d6d40a7288",
+      "code": "379",
+      "title": "บัญชีแค้นวิญญาณอาฆาต",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:44:12",
+      "updated_at": "2027-01-01 21:44:12",
+      "old_link": "https://www.youtube.com/playlist?list=PLR9nY1bcR98I",
+      "new_link": "https://www.youtube.com/playlist?list=PLf2_Fmt7bjAY",
+      "copy_text": "[เสียงเก่า] บัญชีแค้นวิญญาณอาฆาต\nhttps://www.youtube.com/playlist?list=PLR9nY1bcR98I\n[เสียงใหม่] บัญชีแค้นวิญญาณอาฆาต\nhttps://www.youtube.com/playlist?list=PLf2_Fmt7bjAY"
+    },
     {
       "id": "f7982d59-2363-4f3c-ace0-7da431d619c9",
       "code": "378",
