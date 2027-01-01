@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:22",
+  "generated_at": "2027-01-01 21:45:27",
   "records": [
+    {
+      "id": "cc21a105-ce85-4200-9c18-6a3b8ed59218",
+      "code": "230",
+      "title": "บำเพ็ญคู่ครองพิภพ",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:26",
+      "updated_at": "2027-01-01 21:45:26",
+      "old_link": "https://www.youtube.com/playlist?list=PLUVivV5tVCQM",
+      "new_link": "https://www.youtube.com/playlist?list=PLIeqjEVZmScE",
+      "copy_text": "[เสียงเก่า] บำเพ็ญคู่ครองพิภพ\nhttps://www.youtube.com/playlist?list=PLUVivV5tVCQM\n[เสียงใหม่] บำเพ็ญคู่ครองพิภพ\nhttps://www.youtube.com/playlist?list=PLIeqjEVZmScE"
+    },
     {
       "id": "60526c4a-6116-4929-a334-f9897f4b7e9a",
       "code": "229",
