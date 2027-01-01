@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:42:23",
+  "generated_at": "2027-01-01 21:43:05",
   "records": [
+    {
+      "id": "02025dc8-d54d-449a-9b73-8c650ecd663d",
+      "code": "369",
+      "title": "ยอดเซียนกระบี่กลืนสวรรค์",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:43:05",
+      "updated_at": "2027-01-01 21:43:05",
+      "old_link": "https://www.youtube.com/playlist?list=PLGk_H2O7a0hs",
+      "new_link": "https://www.youtube.com/playlist?list=PLPcJIRsDFrw4",
+      "copy_text": "[เสียงเก่า] ยอดเซียนกระบี่กลืนสวรรค์\nhttps://www.youtube.com/playlist?list=PLGk_H2O7a0hs\n[เสียงใหม่] ยอดเซียนกระบี่กลืนสวรรค์\nhttps://www.youtube.com/playlist?list=PLPcJIRsDFrw4"
+    },
     {
       "id": "ce871bc5-fed0-4b40-a1ad-c443a0e9bd10",
       "code": "584",
