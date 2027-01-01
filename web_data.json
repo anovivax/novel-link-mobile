@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:31",
+  "generated_at": "2027-01-01 21:45:36",
   "records": [
+    {
+      "id": "769eca57-d1cc-475c-8a35-9c36ab061c95",
+      "code": "232",
+      "title": "ระบบคัดลอกพรสวรรค์",
+      "category": "blue",
+      "category_name": "แปลนิยายตามใจฉัน",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:36",
+      "updated_at": "2027-01-01 21:45:36",
+      "old_link": "https://www.youtube.com/playlist?list=PLQOm8Vdr5nkU",
+      "new_link": "https://www.youtube.com/playlist?list=PLZkA0a9R-qBQ",
+      "copy_text": "[เสียงเก่า] ระบบคัดลอกพรสวรรค์\nhttps://www.youtube.com/playlist?list=PLQOm8Vdr5nkU\n[เสียงใหม่] ระบบคัดลอกพรสวรรค์\nhttps://www.youtube.com/playlist?list=PLZkA0a9R-qBQ"
+    },
     {
       "id": "d7d457ee-9699-4823-9f1e-3d2a0f9144f5",
       "code": "231",
