@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:45:12",
+  "generated_at": "2027-01-01 21:45:17",
   "records": [
+    {
+      "id": "734e9675-d494-4715-8759-a3c45747d809",
+      "code": "389",
+      "title": "เทพยุทธ์ไร้พ่ายใต้หล้า",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:45:16",
+      "updated_at": "2027-01-01 21:45:16",
+      "old_link": "https://www.youtube.com/playlist?list=PLFpnqFq6yxEg",
+      "new_link": "https://www.youtube.com/playlist?list=PLTraNKOQgCPE",
+      "copy_text": "[เสียงเก่า] เทพยุทธ์ไร้พ่ายใต้หล้า\nhttps://www.youtube.com/playlist?list=PLFpnqFq6yxEg\n[เสียงใหม่] เทพยุทธ์ไร้พ่ายใต้หล้า\nhttps://www.youtube.com/playlist?list=PLTraNKOQgCPE"
+    },
     {
       "id": "48d9b776-4262-4457-8faf-f86d6364b910",
       "code": "388",
