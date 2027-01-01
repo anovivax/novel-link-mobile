@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-01 21:43:49",
+  "generated_at": "2027-01-01 21:43:55",
   "records": [
+    {
+      "id": "f349d0b7-fe8d-4f19-ac9d-1ef792592c12",
+      "code": "377",
+      "title": "ทะลุมิติพลิกชะตาตัวประกอบ",
+      "category": "red",
+      "category_name": "Twilight Novel",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 21:43:55",
+      "updated_at": "2027-01-01 21:43:55",
+      "old_link": "https://www.youtube.com/playlist?list=PLM8Yl_n1bVhg",
+      "new_link": "https://www.youtube.com/playlist?list=PLe11d6I9Jdh4",
+      "copy_text": "[เสียงเก่า] ทะลุมิติพลิกชะตาตัวประกอบ\nhttps://www.youtube.com/playlist?list=PLM8Yl_n1bVhg\n[เสียงใหม่] ทะลุมิติพลิกชะตาตัวประกอบ\nhttps://www.youtube.com/playlist?list=PLe11d6I9Jdh4"
+    },
     {
       "id": "1fc54bc1-4403-43b6-a450-3995e386c672",
       "code": "376",
