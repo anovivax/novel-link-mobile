@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-02 21:17:52",
+  "generated_at": "2027-01-02 21:17:59",
   "records": [
+    {
+      "id": "79b7183c-2f38-47a6-ad63-f6822a04062f",
+      "code": "593",
+      "title": "หวนคืนบัลลังก์จักรพรรดิมาร",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02 21:17:59",
+      "updated_at": "2027-01-02 21:17:59",
+      "old_link": "https://www.youtube.com/playlist?list=PLISUlexXeuB4",
+      "new_link": "https://www.youtube.com/playlist?list=PLdC442fhh7bY",
+      "copy_text": "[เสียงเก่า] หวนคืนบัลลังก์จักรพรรดิมาร\nhttps://www.youtube.com/playlist?list=PLISUlexXeuB4\n[เสียงใหม่] หวนคืนบัลลังก์จักรพรรดิมาร\nhttps://www.youtube.com/playlist?list=PLdC442fhh7bY"
+    },
     {
       "id": "76621200-ea78-4ccd-add8-d4928e38060f",
       "code": "592",
