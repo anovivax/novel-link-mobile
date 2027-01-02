@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-02 21:17:37",
+  "generated_at": "2027-01-02 21:17:44",
   "records": [
+    {
+      "id": "a54f6314-7277-4904-bdaf-35651f33da88",
+      "code": "591",
+      "title": "ระบบหอประมูลไร้พ่าย",
+      "category": "green",
+      "category_name": "Darkness Novel",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02 21:17:44",
+      "updated_at": "2027-01-02 21:17:44",
+      "old_link": "https://www.youtube.com/playlist?list=PLSJUeNQDTVXo",
+      "new_link": "https://www.youtube.com/playlist?list=PLMpEUpDOTFUA",
+      "copy_text": "[เสียงเก่า] ระบบหอประมูลไร้พ่าย\nhttps://www.youtube.com/playlist?list=PLSJUeNQDTVXo\n[เสียงใหม่] ระบบหอประมูลไร้พ่าย\nhttps://www.youtube.com/playlist?list=PLMpEUpDOTFUA"
+    },
     {
       "id": "36fa2d92-5d86-4abc-b410-3076641ababc",
       "code": "590",
